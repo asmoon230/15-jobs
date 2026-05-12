@@ -35,5 +35,5 @@ keyword = "파이썬"
 
 url = "https://www.jobkorea.co.kr/Search?stext={keyword}&tabType=recruit&Page_No=1"
 
-response = requests.get(url)
-print(response.status_code)
+# response = requests.get(url)
+# print(response.status_code)
